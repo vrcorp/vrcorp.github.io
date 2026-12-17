@@ -2,18 +2,223 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hazen Putra Technology</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="PT Hazen Putra Technology (HazenCode) — Software, Automation & AI Studio, pengembang sistem bisnis, SaaS, otomasi AI, dan aplikasi Android.">
+  <title>PT Hazen Putra Technology — HazenCode</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --border: #dce3f0;
+      --text: #111b2e;
+      --muted: #52607a;
+      --accent: #1e5fd8;
+      --accent-soft: #eaf1ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --surface: #121c30;
+        --border: #253451;
+        --text: #ebf1fc;
+        --muted: #9eb0cf;
+        --accent: #6ea3ff;
+        --accent-soft: #182a4a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .eyebrow {
+      display: inline-block;
+      margin: 0 0 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.18;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+    }
+    p { margin: 0 0 14px; }
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 24px;
+    }
+    .card {
+      margin-top: 20px;
+      padding: 22px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .stat {
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.15rem;
+    }
+    .stat span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li { margin: 6px 0; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .btn-primary { color: #081224; }
+    }
+    .meta-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    .meta-table td {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .meta-table tr:last-child td { border-bottom: none; }
+    .meta-table td:first-child {
+      width: 180px;
+      color: var(--muted);
+      padding-right: 12px;
+    }
+    footer {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
 </head>
 <body>
   <main>
-    <h1>Hazen Putra Technology</h1>
-    <p>Pengembang aplikasi Android.</p>
-    <ul>
-      <li><a href="https://vrcorp.github.io/app-policies/">Kebijakan Privasi Aplikasi</a></li>
-      <li><a href="https://vrcorp.github.io/app-policies/seayat/privacy.html">Kebijakan Privasi Seayat: Al-Quran Harian</a></li>
-    </ul>
-    <p>Kontak: <a href="mailto:hazen.techno.id@gmail.com">hazen.techno.id@gmail.com</a></p>
+    <p class="eyebrow">PT Hazen Putra Technology · HazenCode</p>
+    <h1>Software, Automation &amp; AI Studio</h1>
+    <p class="lead">HazenCode adalah studio pengembangan perangkat lunak di bawah naungan <strong>PT Hazen Putra Technology</strong> yang membangun website, sistem bisnis, platform SaaS, otomasi AI, serta aplikasi Android.</p>
+
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hazencode.my.id/" rel="noopener">Kunjungi hazencode.my.id</a>
+      <a class="btn" href="https://vrcorp.github.io/app-policies/">Kebijakan Privasi Aplikasi</a>
+      <a class="btn" href="https://vrcorp.github.io/app-ads.txt">app-ads.txt</a>
+    </div>
+
+    <section class="card" aria-labelledby="profil">
+      <h2 id="profil">Profil &amp; Legalitas Usaha</h2>
+      <table class="meta-table">
+        <tr><td>Badan Usaha</td><td>PT Hazen Putra Technology (Perseroan Perorangan)</td></tr>
+        <tr><td>Merek Studio</td><td>HazenCode — Your Vision. Our Code.</td></tr>
+        <tr><td>Berdiri Sejak</td><td>2019 (berdasarkan rekam jejak proyek digital)</td></tr>
+        <tr><td>NIB</td><td>1709260104674</td></tr>
+        <tr><td>SK Badan Hukum</td><td>AHU-A121782.AH.01.30.Tahun 2026</td></tr>
+        <tr><td>KBLI</td><td>62199</td></tr>
+        <tr><td>Domisili</td><td>Perumahan Graha Kartika Plumbon RT 001 / RW 009, Kebarepan, Kec. Plumbon, Kabupaten Cirebon, Jawa Barat 45155</td></tr>
+      </table>
+      <div class="grid">
+        <div class="stat"><strong>700+</strong><span>Proyek digital terselesaikan</span></div>
+        <div class="stat"><strong>40 Juta+</strong><span>Pengguna sistem yang dibangun</span></div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="layanan">
+      <h2 id="layanan">Layanan Utama</h2>
+      <ul>
+        <li><strong>AI &amp; Business Automation:</strong> AI Customer Service &amp; Chatbot, WhatsApp Bot, dan Agentic Workflow.</li>
+        <li><strong>Website &amp; E-Commerce:</strong> Company Profile, Landing Page, Website Bisnis, dan Online Catalog.</li>
+        <li><strong>Business Management Systems:</strong> POS / Kasir, CRM, Inventori &amp; Gudang, serta HRIS.</li>
+        <li><strong>SaaS &amp; Aplikasi Kustom:</strong> Multi-Tenant Platform, sistem langganan, dan aplikasi mobile Android.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="aplikasi">
+      <h2 id="aplikasi">Aplikasi Mobile &amp; Kebijakan Privasi</h2>
+      <ul>
+        <li><strong>Seayat: Al-Quran Harian</strong> — Ayat harian, waktu salat, dan kalender Islam. (<a href="https://vrcorp.github.io/app-policies/seayat/privacy.html">Kebijakan Privasi</a>)</li>
+        <li><strong>Durar: Hadis Harian</strong> — Hadis harian, syarah, amalan, kuis, dan kultum. (<a href="https://vrcorp.github.io/app-policies/durar/privacy.html">Kebijakan Privasi</a>)</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="kontak">
+      <h2 id="kontak">Kontak Resmi</h2>
+      <table class="meta-table">
+        <tr><td>Situs Resmi</td><td><a href="https://hazencode.my.id/" rel="noopener">https://hazencode.my.id/</a> &amp; <a href="https://hazenstore.my.id/" rel="noopener">hazenstore.my.id</a></td></tr>
+        <tr><td>Email</td><td><a href="mailto:hazen.techno.id@gmail.com">hazen.techno.id@gmail.com</a></td></tr>
+        <tr><td>WhatsApp</td><td><a href="https://wa.me/628817769047" rel="noopener">+62 881-7769-047</a></td></tr>
+        <tr><td>Media Sosial</td><td>
+          <a href="https://www.instagram.com/hazen_pt/" rel="noopener">Instagram</a> ·
+          <a href="https://www.tiktok.com/@hazen_ptec" rel="noopener">TikTok</a> ·
+          <a href="https://www.facebook.com/profile.php?id=61595290115722" rel="noopener">Facebook</a>
+        </td></tr>
+      </table>
+    </section>
+
+    <footer>
+      &copy; 2026 PT Hazen Putra Technology. Verifikasi penayang iklan: <a href="/app-ads.txt">app-ads.txt</a>.
+    </footer>
   </main>
 </body>
 </html>
